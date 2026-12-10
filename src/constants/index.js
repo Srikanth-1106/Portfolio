@@ -46,7 +46,6 @@ import {
   aapaavaniLogo,
   youtubeLogo,
   backend,
-  creator,
   web,
   cplusplus,
   notreDameLogo,
@@ -84,21 +83,13 @@ const navLinks = [
 ];
 
 const sequenceText = [
-  "Cloud / DevOps Engineer",
+  "Cloud Engineer",
   1200,
-  "Software Engineer",
-  1000,
-  "Full Stack Developer",
-  1000,
+  "DevOps Engineer",
+  1200,
   "AWS & CI/CD Specialist",
   1200,
-  "<ReactJs Developer />",
-  1000,
   "MERN Stack Developer",
-  1000,
-  "Flutter Developer",
-  1000,
-  "Problem Solver",
   1000,
 ];
 
@@ -128,10 +119,6 @@ const services = [
   {
     title: "Web Developer",
     icon: web,
-  },
-  {
-    title: "Flutter Developer",
-    icon: creator,
   },
 ];
 
