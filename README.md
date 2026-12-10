@@ -145,10 +145,10 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 📞 Contact
 
-- **LinkedIn**: [Srikanth Senthilkumar](https://www.linkedin.com/in/srikanthatssn/)
+- **LinkedIn**: [Srikanth S](https://www.linkedin.com/in/srikanthatssn/)
 - **GitHub**: [Srikanth-1106](https://github.com/Srikanth-1106)
 - **Email**: senthilsri1106@gmail.com
 - **Phone**: +91 63799 25198
 
-© 2024 Srikanth Senthilkumar. All Rights Reserved.
+© 2024 Srikanth S. All Rights Reserved.
 

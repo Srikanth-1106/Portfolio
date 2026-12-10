@@ -127,10 +127,6 @@ const services = [
     icon: backend,
   },
   {
-    title: "Software Engineer",
-    icon: web,
-  },
-  {
     title: "Backend Developer",
     icon: backend,
   },
@@ -320,7 +316,7 @@ const education = [
     date: "Sep 2023 – Apr 2026",
     points: [
       "Completed Bachelor of Engineering in Computer Science and Engineering",
-      "CGPA: 6.5%",
+      "CGPA: 6.615",
       "Studied core computer science subjects including Cloud Infrastructure, Distributed Systems, Operating Systems, Database Management Systems, and Software Engineering."
     ],
   },

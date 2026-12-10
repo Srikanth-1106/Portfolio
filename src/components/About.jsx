@@ -52,7 +52,7 @@ const About = ({ isMobile }) => {
             <motion.p
               variants={fadeIn("", "", 0.1, 1)}
               className="mt-4 text-secondary text-[17px] max-w-4xl leading-[30px]">
-              Hello! I am Srikanth Senthilkumar, a passionate Cloud / DevOps Engineer and Software Engineer with a Bachelor of Engineering in Computer Science from SSN College of Engineering, Chennai. I have hands-on experience in AWS (EC2, ECS, ECR, S3, IAM, CloudWatch, Lambda, FIS), CI/CD automation with GitHub Actions and AWS CodePipeline, Docker & Docker Buildx, Terraform, and disaster recovery automation. Alongside my cloud expertise, I bring strong software engineering skills in Next.js, React, Node.js, Express, MERN stack, Supabase, Flutter, and WebXR. I thrive in building reliable, scalable, automated cloud-native systems and making a meaningful impact through technology!
+              Hello! I am Srikanth S, a passionate Cloud / DevOps Engineer with a Bachelor of Engineering in Computer Science from SSN College of Engineering, Chennai. I have hands-on experience in AWS (EC2, ECS, ECR, S3, IAM, CloudWatch, Lambda, FIS), CI/CD automation with GitHub Actions and AWS CodePipeline, Docker & Docker Buildx, Terraform, and disaster recovery automation. I thrive in building reliable, scalable, automated cloud-native systems and making a meaningful impact through technology!
             </motion.p>
 
             <a
