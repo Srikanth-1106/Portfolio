@@ -47,7 +47,6 @@ import {
   youtubeLogo,
   backend,
   creator,
-  mobile,
   web,
   cplusplus,
   notreDameLogo,
@@ -127,16 +126,8 @@ const services = [
     icon: backend,
   },
   {
-    title: "Backend Developer",
-    icon: backend,
-  },
-  {
     title: "Web Developer",
     icon: web,
-  },
-  {
-    title: "Problem Solving",
-    icon: mobile,
   },
   {
     title: "Flutter Developer",
